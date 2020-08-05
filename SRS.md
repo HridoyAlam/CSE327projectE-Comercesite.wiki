@@ -1,10 +1,10 @@
 Welcome to the CSE327projectE-Comercesite wiki!
 
-# Software Requirements Specification
+# Software Requirements Specification (SRS)
 ## for 
-## E-Commerce Web Application
+## E-Commerce Web Application (EasyBuy)
 
-### Prepared by Jahidul Alam (1621558642), Raisa Mehjabin Azni (1620216642) , MD.Mohaimenur (1731268642)
+### Prepared by Raisa Mehjabin Azni (1620216642) ,MD.Mohaimenur (1731268642) ,Jahidul Alam (1621558642),
 
 Electrical and Computer Engineering (ECE)
 
@@ -19,8 +19,8 @@ North South University, Bangladesh
 
 ### 1.1 Purpose
 
-The e-commerce web application is intended to provide complete solutions for vendors as well as customers through a single gateway using the Internet.
-Defining and describing the functions and specifications of the  E-Commerce System  is the primary goal of this Software Requirements Specification (SRS). This Software Requirements Specification actually stands for the usability of the e-commerce site, which will make it easier to surf through the latest products available on the market for the official users. In clear terms, the system’s primarily implements the required functionality as specified by our customers and clients. 
+The e-commerce web application EasyBuy is intended to provide complete solutions for vendors as well as customers through a single gateway using the Internet.
+Defining and describing the functions and specifications of the  E-Commerce System is the primary goal of this Software Requirements Specification (SRS). This Software Requirements Specification actually stands for the usability of the e-commerce site, which will make it easier to surf through the latest products available on the market for the official users. In clear terms, the system’s primarily implements the required functionality as specified by our customers and clients. 
 
 ### 1.2 Intended Audience
 
@@ -39,7 +39,7 @@ In this web application, we are focusing on mainly 4 types of moderators.
 The intended audience can use this Software Requirement Specification (SRS) document in multiple ways by following the detailed description and criterion of individual functions provided by the moderators and developers of this project.
 
 **• Adding new functions:**
-The front-end and back-end developers can efficiently use this document to add new functionalities to the existing system. It is mandatory to follow the detailed functional structure of the existing model. This will allow the developers to maintain the internal connection between different functional elements of the system. the detailed description of unit testing of each feature will also be elaborately described in this documents for the test managers to use.
+The front-end and back-end developers can efficiently use this document to add new functionalities to the existing system. It is mandatory to follow the detailed functional structure of the existing model. This will allow the developers to maintain the internal connection between different functional elements of the system. the detailed description of unit testing of each feature will also be elaborately described in this document for the test managers to use.
 
 **• Updating existing features:**
 As Software Requirement Specification (SRS) document has all the detailed specifications of the features, it is possible to make any trivial changes to the implementation of the features so that they can perform more smoothly and without any failure in real-time.
@@ -156,11 +156,11 @@ The operating system needed to access this e-commerce web application is windows
 
 • product being out of stock.
 
-• User may face unwanted cart added or unwanted amount in their cart.
+• Users may face unwanted cart added or unwanted amounts in their cart.
 
 • Wait for payment confirmation notification.
 
-• User sometimes have to provide their information more than one times.
+• Users sometimes have to provide their information more than one times.
 
 
 ### 2.5 Assumptions
@@ -189,7 +189,7 @@ The Assumptions needed to be considered while building the e-commerce web applic
 
 ### 3.1 Functional Requirements
 
-**Product List:-**
+**1. Product List:**
 
   **As a** registered member
 
@@ -203,7 +203,7 @@ The Assumptions needed to be considered while building the e-commerce web applic
     
     •       There will be at least 2 or 3 rows containing the products on each page.
 
-    •	There will be a page system to navigate and search through the products.
+    •	There will be a paging system to navigate and search through the products.
 
     •	Each product on the home page will have labels. For example, category, new, bestseller, etc.
 
@@ -213,7 +213,7 @@ The Assumptions needed to be considered while building the e-commerce web applic
 
 
     
-**Adding items to a cart:-**
+**2. Adding items to a cart:**
 
 
   **As a** registered member
@@ -237,7 +237,7 @@ The Assumptions needed to be considered while building the e-commerce web applic
           
     •	Registered members will be able to check whether the product is in the cart. If not then he/she can add the product
 
-**Creating an order summary:-**
+**3. Creating an order summary:**
         
   **As a** registered member
 
@@ -260,7 +260,7 @@ The Assumptions needed to be considered while building the e-commerce web applic
 
     •	Registered members will be able to continue their shopping or will be able to proceed to checkout.\\ 
 
-**The checkout process:-**
+**4. The checkout process:**
         
   **As a** registered member
 
@@ -277,7 +277,7 @@ The Assumptions needed to be considered while building the e-commerce web applic
 
     •	They will choose the payment method.
 
-**Handling payments with Stripe:-**
+**5. Handling payments with Stripe:**
         
   **As a** registered member
 
@@ -296,11 +296,11 @@ The Assumptions needed to be considered while building the e-commerce web applic
 
     •	After payment they will get an email notification.
 
-**Discount codes:-**
+**6. Discount codes:**
         
   **As a** registered member
 
-  **I want to** add a coupon code or promo code which is provided by the admin users, to reduce the total payment of 20(percent) or 30(percent). I need to attach this code when I finished adding the product to the cart list. Inside the cart form, I need to provide this code to get a discount.
+  **I want to** add a coupon code or promo code which is provided by the admin users, to reduce the total payment of 20(percent) or 30(percent).  
 
   **So that,** I can easily take the discount code.
 
@@ -309,13 +309,17 @@ The Assumptions needed to be considered while building the e-commerce web applic
 
     •       The code will be character code with 15 digits.
 
-    •	Auto reducing the amount.
+    •       Registered members need to attach this code when he/she is finished adding the product to the cart list.
+
+    •       Inside the cart form registered members will provide this code to get a discount.
+
+    •	Auto reduction of the total amount.
 
     •	If one user adds coupon code in their buying history then the second time it's restricted.
 
     •	After payment they will get an email notification.
 
-**Guest Activity:-**
+**7. Guest Activity:**
         
   **As a** Guest
 
