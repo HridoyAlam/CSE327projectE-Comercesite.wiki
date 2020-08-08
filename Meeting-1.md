@@ -1,10 +1,8 @@
 # **_Meeting-1 Agenda_**
-## Date/Location: 08-August-2020 at 9:00 PM on Slack   
-
-
+### Date/Location: 08-August-2020 at 9:00 PM on Slack   
 ### Information Updates/Reminders
 =============================
-* The next 6-8 weeks, we are going to work on a e-commerce web-application (EasyBuy).
+* The next 6-8 weeks, we are going to work on an e-commerce web-application (EasyBuy).
 * Everyone should be able to use git, Github wiki’s, Trello, Slack.
 * Everyone should research what programming language we should use.
 * Everyone needs to gather information about which framework the team will use and what architectural pattern to follow.   
@@ -23,6 +21,31 @@ decided. Someone needs to create and invite other team members.
 * Allocate one/two team members to check coding standards. They should come up with at-least 2 coding standards.
 * Allocate one/two team members to check documentation tool(s). They should come up with at-least 1/2 tools (with a brief summary of the usage, advantages, and disadvantages) for source code-level documentation.
 
-Meeting 
+# **_Meeting-1 Minutes_**
+### Date/Location: 08-August-2020 at 9:00 PM on Slack   
+### Attendees: Raisa Mehjabin Azni (RM), Jahidul Alam (JA), MD.Mohaimenur (MM)
+Start Time: 
+
+End Time: 
+### Decisions
+=========
+* The programming language that is going to be used in this project is Python.
+* The framework that will be followed is the Django framework.
+* The architectural pattern that will be followed in this project is MVC (Model-View-Controller) architectural pattern.
+* MM will decide on the coding standard to follow in this project. Come-up with at least 2 coding standards.
+* RM, JA will decide on the documentation tool to use for source code documentation purposes. Research on at least 2 documentation tools.
+### Actions
+=======
+1. Decide the coding standard to maintain in this project. Select at least 2 coding standards that everyone can follow. 
+2. Decide which documentation tool to use. Come-up with at least 2 documentation tools. Give a brief description of its usage and advantages.
+
+| Action  | Allocated team members | Deadline | 
+| ------------- | ------------- | ------------- |
+| Action-1  | MM  | 9/08/20  |
+| Action-2  | RM, JA  | 16/08/20  |
+
+
+
+
 
 
