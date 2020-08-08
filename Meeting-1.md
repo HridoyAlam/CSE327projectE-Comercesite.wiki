@@ -24,9 +24,9 @@ decided. Someone needs to create and invite other team members.
 # **_Meeting-1 Minutes_**
 ### Date/Location: 08-August-2020 at 9:00 PM on Slack   
 ### Attendees: Raisa Mehjabin Azni (RM), Jahidul Alam (JA), MD.Mohaimenur (MM)
-Start Time: 
+Start Time: 10:31 PM 
 
-End Time: 
+End Time: 11:09 PM
 ### Decisions
 =========
 * The programming language that is going to be used in this project is Python.
@@ -41,7 +41,7 @@ End Time:
 
 | Action  | Allocated team members | Deadline | 
 | ------------- | ------------- | ------------- |
-| Action-1  | MM  | 9/08/20  |
+| Action-1  | MM  | 10/08/20  |
 | Action-2  | RM, JA  | 16/08/20  |
 
 
