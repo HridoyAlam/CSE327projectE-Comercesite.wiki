@@ -1,5 +1,5 @@
 # **_Meeting-1 Agenda_**
-### Date/Location: 08-August-2020 at 9:00 PM on Slack   
+### Date/Location: 08-August-2020 at 10:30 PM on Slack   
 ### Information Updates/Reminders
 =============================
 * The next 6-8 weeks, we are going to work on an e-commerce web-application (EasyBuy).
@@ -22,7 +22,7 @@ decided. Someone needs to create and invite other team members.
 * Allocate one/two team members to check documentation tool(s). They should come up with at-least 1/2 tools (with a brief summary of the usage, advantages, and disadvantages) for source code-level documentation.
 
 # **_Meeting-1 Minutes_**
-### Date/Location: 08-August-2020 at 9:00 PM on Slack   
+### Date/Location: 08-August-2020 at 10:30 PM on Slack   
 ### Attendees: Raisa Mehjabin Azni (RM), Jahidul Alam (JA), MD.Mohaimenur (MM)
 Start Time: 10:31 PM 
 
