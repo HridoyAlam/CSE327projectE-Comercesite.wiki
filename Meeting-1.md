@@ -47,23 +47,24 @@ End Time: 11:09 PM
 # **_Meeting-1 Decisions_**
 ## Purpose
 
-Our goal is to create uniform coding guidelines among programmer so that programs can easier to  read , check and maintain. Its helps different persons to easily understand the code scenario. When a project adheres to common standards many good things happen:
+Our goal is to create uniform coding guidelines among programmers so that programs can easier to read, check, and maintain. It helps different persons to easily understand the code scenario. When a project adheres to common standards many good things happen:
 
-* New people can easily understand the code standard and speed up there               code quickly.
+* New people can easily understand the code standard and speed up there code quickly.
 
-* New programmer make fewer mistake in consistent environments.
+* New programmers make fewer mistakes in inconsistent environments.
 
 * Maintain is very easy for every new programmer.
 
 There are many coding standards format exist but now we are discussing some of them here.
 
 ### 1. Naming Convention:
-The most important consideration in naming a variable, constant is that totally explain the exact meaning that the structure tell. Clean and meaningful names makes the code more readable and minimizes the complexity and less amount of comments needed.
-Naming Convention is many type. We discuss some of them which are easy to follow and every programmer familiar with it.
+The most important consideration in naming a variable, constant is that totally explains the exact meaning that the structure tells. Clean and meaningful names make the code more readable and minimizes the complexity and less amount of comments needed.
+Naming Convention is any type. We discuss some of them which are easy to follow and every programmer familiar with it.
 	
 * Pascal Casing:
 
-In this case, programmer can declare their variable names with this style. 
+In this case, the programmer can declare their variable names with this style. 
+
 Example:  Normal style is (int usernumber),
           Pascal Casing is (int UserNumber)
 It is helpful because of its upper case word. Each word must have upper case letter at the beginning. It also looks nice to see.
@@ -71,39 +72,49 @@ It is helpful because of its upper case word. Each word must have upper case let
 * Naming Constants:
 
 In this convention constants and functions shall be nouns, with or without modifiers. 
+
 Example: Line, InputLine, NumInputLines
-Constants variable name should be Capitalized: MAX_LINES(its easy to understand that this is not changed)
+Constants variable name should be Capitalized: MAX_LINES(it's easy to understand that this is not changed)
 
 
 * Use of prefix of a data variable:
 
-This naming convention is widely used in C and Visual Basic language. If used, prefixes can vary from language to language and across applications. A list of the prefixes should to be defined as part of the project specific standard.
+This naming convention is widely used in C and Visual Basic language. If used, prefixes can vary from language to language and across applications. A list of the prefixes should be defined as part of the project-specific standard.
+
 Example: char *apchFileSpec[10]. And that tells us a lot more about the variable than a simple name FileSpec.
 	
 ### 2. Indentation:
 Proper and consistent indentation is important in producing easy to read and maintainable programs. 
-*Emphasize the body of a control statement such as a loop or select     statement
-                      *The body of a conditional statement 
-		  *new scope block
+
+* Emphasize the body of a control statement such as a loop or select statement
+
+* The body of a conditional statement
+
+* new scope block
 
 	A minimum of 3 spaces shall be used to indent. Generally, indenting by three or four spaces is considered to be adequate. Once the programmer chooses the number of spaces to indent by, then it is important that this indentation amount be consistently applied throughout the program. Tabs shall not be used for indentation purposes.
 
 Example: 
-	for ( int i = 0 ; i < number_of_employees ; ++i ) 
+	
+`for ( int i = 0 ; i < number_of_employees ; ++i ) 
+
 { 
-total_wages += employee [ i ] . wages ; 
-               }
 
+        total_wages += employee [ i ] . wages ; 
 
+}
 	 
 { 
-System.out.println (  “VIN: “ +  vin ) ; 
-System.out.println (  “Make: “ +  make ) ; 
-System.out.println (  “Model: “ +  model ) ; 
-System.out.println (  “Year: “ +  year ) ; 
-  }
 
+        System.out.println (  “VIN: “ +  in ) ; 
 
+        System.out.println (  “Make: “ +  make ) ; 
+
+        System.out.println (  “Model: “ +  model ) ; 
+
+        System.out.println (  “Year: “ +  year ) ; 
+
+}`
 
 ### Inline Comments: 
 
