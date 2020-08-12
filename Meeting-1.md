@@ -57,7 +57,7 @@ Our goal is to create uniform coding guidelines among programmer so that program
 
 There are many coding standards format exist but now we are discussing some of them here.
 
-1. Naming Convention:
+### 1. Naming Convention:
 The most important consideration in naming a variable, constant is that totally explain the exact meaning that the structure tell. Clean and meaningful names makes the code more readable and minimizes the complexity and less amount of comments needed.
 Naming Convention is many type. We discuss some of them which are easy to follow and every programmer familiar with it.
 	
@@ -80,7 +80,7 @@ Constants variable name should be Capitalized: MAX_LINES(its easy to understand 
 This naming convention is widely used in C and Visual Basic language. If used, prefixes can vary from language to language and across applications. A list of the prefixes should to be defined as part of the project specific standard.
 Example: char *apchFileSpec[10]. And that tells us a lot more about the variable than a simple name FileSpec.
 	
-2. Indentation:
+### 2. Indentation:
 Proper and consistent indentation is important in producing easy to read and maintainable programs. 
 *Emphasize the body of a control statement such as a loop or select     statement
                       *The body of a conditional statement 
@@ -142,10 +142,12 @@ The proper use of spaces within a line of code can enhance readability. Good rul
 Example: 
 
 Bad: 
+
 cost=price+(price*sales_tax); 
 fprintf(stdout ,“The total cost is %5.2f\n”,cost); 
 
 Better: 
+
 cost = price + ( price * sales_tax ); 
 
 fprintf (stdout, “The total cost is %5.2f\n”, cost) ;
