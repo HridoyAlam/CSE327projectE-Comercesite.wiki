@@ -2,7 +2,7 @@
 
 ## By Raisa Mehjabin Azni, Jahidul Alam, MD.Mohaimenur
 
-Course: CSE327
+Course: CSE327 (Software Engineering)
 
 Section: 07
 
