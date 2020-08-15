@@ -1,6 +1,6 @@
 # Welcome to the EasyBuy E-Commerce site Project wiki!
 
-## By Raisa Mehjabin Azni, MD.Mohaimenur, Jahidul Alam
+## By Raisa Mehjabin Azni, Jahidul Alam, MD.Mohaimenur
 
 Course: CSE327
 Section: 07
