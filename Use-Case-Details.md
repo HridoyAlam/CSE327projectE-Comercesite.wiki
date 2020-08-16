@@ -168,7 +168,7 @@
 5.	Page not found.
 6.	System failure, need a reboot.
 
-### 6. Use Case Title: Applying Promo code
+### 6. Use Case Title: Apply Promo code
 
 **Author:** customer
 
@@ -200,7 +200,7 @@
 2.	It is time-binding that’s why a customer has a limited time to apply it.
 3.	Without coupon code, the admin user can set a direct discount amount without giving discount code to their customer.
 
-### 7. Use Case Title: Check out and payment
+### 7. Use Case Title: Proceed with Check out and payment
 
 Actor: Registered member
 
