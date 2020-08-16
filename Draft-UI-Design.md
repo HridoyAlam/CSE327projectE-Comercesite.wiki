@@ -1,1 +1,1 @@
-# Draft UI Design
+Draft of the User Interface (UI) of EasyBuy e-commerce web-application.
