@@ -204,7 +204,7 @@
 
 **Actor:** Registered member
 
-**Scenario: **
+**Scenario:**
 
 1. Input product amount.
 2. Check product details
@@ -217,7 +217,7 @@
 
 **Pre-condition:**
 
-1.URL of the login page from a web browser.
+ 1. URL of the login page from a web browser.
 
 **Post-condition:**
 
