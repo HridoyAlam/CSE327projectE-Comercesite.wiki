@@ -1,5 +1,3 @@
-# Use Case Details
-
 ### 1. Use Case Title: Register to EasyBuy
 
 **Actor:** User
