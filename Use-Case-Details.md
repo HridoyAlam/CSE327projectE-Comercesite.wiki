@@ -1,5 +1,32 @@
 # Use Case Details
 
+### Use Case Title: Login to the system
+
+Actor: Registered member
+
+Scenario: 
+
+1. Input User Name and Password
+2. Save Name and password(cookies)
+3. Input VISA card number
+4. Asking for saving Visa Card number 
+5. Remember password.
+
+Pre-condition:
+
+1. URL of the login page from a web browser.
+
+Post-condition:
+
+1. Successful login – Logging in to the system.
+2. Unsuccessful login- Stay on the same page showing.
+3. Exception – Stay on the same page if possible.
+
+Exception:
+
+1. Required page not found
+2. No database connection
+
 ### **1. Use Case Title:** View and select products from the product list
 **Actor:** Registered member
 
@@ -15,7 +42,7 @@
 
 **Pre-condition:**
 1.	The user will have to be a registered member of the system.
-2.	The registered member will have to log in to the system in order to view and browse through the product.
+2.	The registered member will have to log in to the system to view and browse through the product.
 
 **Post-condition:**
 1.	The registered member will be able to select his/her desired product.
@@ -71,7 +98,7 @@
 1.	The registered member will add his/her desired product to the cart.
 2.	The product chosen by the registered member will be added to the list of products in the ordered product list/cart page.
 3.	All the products ordered by the registered member will be visible to the registered member in one place.
-4.	The registered member can see the price of each individual product on this page listed in a table.
+4.	The registered member can see the price of each product on this page listed in a table.
 5.	The registered member can increase or decrease the number of products he/she wants to purchase.
 6.	The registered member can add or delete a product from the cart.
 7.	A pop-up notification will be displayed every time the registered member adds a product in the cart or removes it from the cart.
@@ -121,10 +148,40 @@
 3.	 One user can use coupon code only one time.
 4.	After applying the coupon code, the writing field of the code is disappeared.
 5.	A wrong coupon code is not acceptable. 
-6.	Coupon code is applicable only to specific items of the product list.
+6.	Coupon code applies only to specific items of the product list.
 
 **Exception:**
 
 1.	Coupon code is fully dependent on the admin user. If the Admin user wanted to give their customer discount then they sent an email code.
 2.	It is time-binding that’s why a customer has a limited time to apply it.
 3.	Without coupon code, the admin user can set a direct discount amount without giving discount code to their customer.
+
+### Use Case Title: Check out and payment
+
+Actor: Registered member
+
+Scenario: 
+
+1. Input product amount.
+2. Check product details
+3. Input VISA card number
+4. Asking for saving Visa Card number 
+5. Remember Card number for future transactions.
+6. Input location details with zip code.
+7. Input discount code if have.
+8. Input the final amount of payment.
+
+Exception:
+
+1. Required page not found.
+2. No database connection
+
+Pre-condition:
+
+1.URL of the login page from a web browser.
+
+Post-condition:
+
+1. Successful login – Logging in to the system.
+2. Unsuccessful login- Stay on the same page showing.
+3. Exception – Stay on the same page if possible.
