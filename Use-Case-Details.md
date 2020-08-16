@@ -202,9 +202,9 @@
 
 ### 7. Use Case Title: Proceed with Check out and payment
 
-Actor: Registered member
+**Actor:** Registered member
 
-Scenario: 
+**Scenario: **
 
 1. Input product amount.
 2. Check product details
@@ -215,17 +215,17 @@ Scenario:
 7. Input discount code if have.
 8. Input the final amount of payment.
 
-Exception:
-
-1. Required page not found.
-2. No database connection
-
-Pre-condition:
+**Pre-condition:**
 
 1.URL of the login page from a web browser.
 
-Post-condition:
+**Post-condition:**
 
 1. Successful login – Logging in to the system.
 2. Unsuccessful login- Stay on the same page showing.
 3. Exception – Stay on the same page if possible.
+
+**Exception:**
+
+1. Required page not found.
+2. No database connection
