@@ -42,9 +42,11 @@ End Time: 11:09 PM
 | Action  | Allocated team members | Deadline | 
 | ------------- | ------------- | ------------- |
 | Action-1  | MM  | 11/08/20  |
-| Action-2  | RM, JA  | 16/08/20  |
+| Action-2  | RM, JA  | 25/08/20  |
 
 # **_Meeting-1 Decisions_**
+
+# Coding Standard
 ## Purpose
 
 Our goal is to create uniform coding guidelines among programmers so that programs can easier to read, check, and maintain. It helps different persons to easily understand the code scenario. When a project adheres to common standards many good things happen:
