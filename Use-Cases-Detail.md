@@ -122,7 +122,7 @@
 
 **Pre-condition:**
 
- 1. URL of the login page from a web browser.
+1. URL of the login page from a web browser.
 
 **Post-condition:**
 
@@ -134,3 +134,28 @@
 
 1. Required page not found.
 2. No database connection
+
+### 5. Use Case Title: Keeping track
+
+**Actor:** Registered member
+
+**Scenario:**
+
+1. Input order number (received after order)
+2. Input email (used during the order)
+
+**Pre-condition:**
+
+1. URL of  tracker page from the web browser
+2. Stable internet connection
+
+**Post-condition:**
+
+1. To see the details, stayed on the same page
+2. Able to see the condition of your order.
+
+**Exception:**
+
+1. Required page not found
+2. No database connection
+3. Invalid order id
