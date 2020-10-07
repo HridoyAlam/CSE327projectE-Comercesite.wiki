@@ -42,6 +42,7 @@ class ViewPageTests(SimpleTestCase):
 
  # Unit testing for order(checkout)
 
+# we have created a test class for order update
     class orderUpdateTest(TestCase):
     def setUp(self):
         self.update_id = get_user_model().objects.create_user(update_id='1254')
