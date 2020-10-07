@@ -41,7 +41,8 @@
 2.	On the detail page, the registered member will be able to see a detailed description of the product’s specification and usage.
 3.	The registered member will be able to see pictures of the product.
 4.	The registered member will be able to add the product to the cart or remove it from the cart from the product detail page.
-5.      There will be also a button to buy the product directly.
+5.      There will be an option to buy the product directly from the product view/detail page.
+
 
 **Pre-condition:**
 
