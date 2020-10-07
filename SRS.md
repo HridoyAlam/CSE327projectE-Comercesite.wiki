@@ -191,7 +191,7 @@ The Assumptions needed to be considered while building the e-commerce web applic
 
 **1. Product List:**
 
-  **As a** registered member
+  **As a** user
 
   **I want to** see all the latest products available on the e-commerce home page.
 
@@ -203,20 +203,17 @@ The Assumptions needed to be considered while building the e-commerce web applic
     
     •       There will be at least 2 or 3 rows containing the products on each page.
 
-    •	There will be a paging system to navigate and search through the products.
+    •	There will be arrows on both sides to navigate through the products.
 
-    •	Each product on the home page will have labels. For example, category, new, bestseller, etc.
+    •	Each product on the home page will have an image, price, product description, quick view, and add to cart option.
 
-    •	Registered members will be able to see the total amount of product he/she has selected for purchase on the home page.
-
-    •	Machine Learning algorithm will be applied to identify which products are new and bestsellers.
-
+    •	Users will be able to see the total amount of product he/she has selected for purchase on the home page.
 
     
-**2. Adding items to a cart:**
+**2. Adding items to a cart (Product View/Detail):**
 
 
-  **As a** registered member
+  **As a** User
 
   **I want to** add the product from its item detail page to the cart.
 
@@ -225,17 +222,16 @@ The Assumptions needed to be considered while building the e-commerce web applic
       
   **Confirmation/Acceptance:**
         
-    •       Registered members will be able to see a detailed picture of the selected product.
+    •       Users will be able to see a detailed picture of the selected product.
+                    
+    •	Users will be able to see a detailed description of the functionality of the product.
+    
+    •	Users will be able to directly buy the product to the cart from the product detail page through buy now option.
           
-    •	The category of the product will be mentioned on its detail page.
+    •	Users will be able to add and remove the product to the cart from the product detail page.
           
-    •	Registered members will be able to see a detailed description of the functionality of the product.
-          
-    •	Registered members will be able to see if there is a discount on the product. If there isn’t then will have the original price.
-          
-    •	Registered members will be able to add and remove the product to the cart from the product detail page.
-          
-    •	Registered members will be able to check whether the product is in the cart. If not then he/she can add the product
+    •	Users will be able to check whether the product is in the cart. If not then he/she can add the product
+
 
 **3. Creating an order summary:**
         
@@ -258,9 +254,10 @@ The Assumptions needed to be considered while building the e-commerce web applic
 
     •	If there are discounts available on multiple products, they will be applied while calculating the total amount. It will show the total price and total final price.
 
-    •	Registered members will be able to continue their shopping or will be able to proceed to checkout.\\ 
+    •	Registered members will be able to continue their shopping or will be able to proceed to checkout. 
 
-**4. The checkout process:**
+
+**4. The checkout process and payment:**
         
   **As a** registered member
 
@@ -275,67 +272,27 @@ The Assumptions needed to be considered while building the e-commerce web applic
 
     •	They have to check that they are going to the shipping address is the same as my billing address.
 
-    •	They will choose the payment method.
-
-**5. Handling payments with Stripe:**
-        
-  **As a** registered member
-
-  **I want to** confirm my product which I am going to buy. I have to pay for those products using my VISA card.
-
-  **So that,** I can finish my purchase and logout.
-
-       
- **Confirmation/Acceptance:**
-
-    •       Registered members will be able to pay their bills through their VISA cards.
-
     •	Registered members will be able to get a notification after their successful persuasion.
 
     •	Registered members can save their VISA card numbers for the next purchase if they want.
 
     •	After payment they will get an email notification.
 
-**6. Discount codes:**
-        
-  **As a** registered member
+**5. Keeping track:**
 
-  **I want to** add a coupon code or promo code which is provided by the admin users, to reduce the total payment of 20(percent) or 30(percent).  
+  **As a** user
 
-  **So that,** I can easily take the discount code.
+  **I want to** track the movement of my product
 
-       
- **Confirmation/Acceptance:**
+  **So that,** I can monitor whether my ordered product is arriving or canceled.
 
-    •       The code will be character code with 15 digits.
+  **Confirmation/Acceptance:**
+    
+    •	Customer has to provide his/her order number (which one he/she received after successful purchased) and email address which one he/she used during order time.
 
-    •       Registered members need to attach this code when he/she is finished adding the product to the cart list.
+    •	If they provide all correct required information they will be able to see the details
 
-    •       Inside the cart form registered members will provide this code to get a discount.
 
-    •	Auto reduction of the total amount.
-
-    •	If one user adds coupon code in their buying history then the second time it's restricted.
-
-    •	After payment they will get an email notification.
-
-**7. Guest Activity:**
-        
-  **As a** Guest
-
-  **I want to** explore the products and features available on this e-commerce site.
-
-  **So that,** I can decide whether I want to sign up and purchase from this website or not
-       
- **Confirmation/Acceptance:**
-
-    •       Guests will be able to see the list of products available on the website.
-
-    •	Guests will have the sign-up option on the homepage so that he/she can become an official, registered member.
-
-    •	The checkout option will not be visible to the guests.
-
-    •	All the prominent features like labels or discounts will be visible to the guests.
 
 ### 3.2 Non Functional Requirements
 
