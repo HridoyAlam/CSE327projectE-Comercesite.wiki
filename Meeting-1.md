@@ -63,13 +63,23 @@ There are many coding standards format exist but now we are discussing some of t
 The most important consideration in naming a variable, constant is that totally explains the exact meaning that the structure tells. Clean and meaningful names make the code more readable and minimizes the complexity and less amount of comments needed.
 Naming Convention is any type. We discuss some of them which are easy to follow and every programmer familiar with it.
 	
-* Pascal Casing:
+* Camel Casing:
 
 In this case, the programmer can declare their variable names with this style. 
 
 Example:  Normal style is (int usernumber),
-          Pascal Casing is (int UserNumber)
-It is helpful because of its upper case word. Each word must have upper case letter at the beginning. It also looks nice to see.
+          Pascal Casing is (int userNumber)
+The first letter of the first word is lower case, and the first letter of the second word is upper case.
+
+* Snake casing:
+
+Snake case (stylized as snake_case) refers to the style of writing in which each space is replaced by an underscore (_) character and the first letter of each word written in lowercase. It is a commonly used naming convention in computing, for example for variable and subroutine names, and for filenames. 
+
+Example,
+
+user_login_count
+
+Every word will be in lower case and separated by an underscore.
 
 * Naming Constants:
 
