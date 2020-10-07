@@ -18,3 +18,24 @@ class ViewsTestCase(TestCase):
 The ViewsTestCase contains a test_index_loads_properly method that uses the Django test client to visit the index/home page (Product list) of the website (http://127.0.0.1:8000, where it is the IP address of the server I am using). Then the test method checks whether the response has a status code of 200, which means the page responded without any errors. As a result, I can be sure that when the user visits, it will respond without errors too.
 
 Here, we have created a test case for testing that the view rendering the index page works without errors.
+
+I have also written test cases to test the behavior in urls.py file where we pass names. And also whether the correct template has been fetched.
+
+class ViewPageTests(SimpleTestCase):
+
+      def test_index_status_code(self):
+           response = self.client.get('/')
+           self.assertEquals(response.status_code, 200)
+
+      def test_index_url_name(self):
+           response = self.client.get(reverse('ShopHome'))
+           self.assertEquals(response.status_code, 200)
+      
+      # Test case to test function of the urls.
+
+      def test_correct_template(self):
+           response = self.client.get(reverse('ShopHome'))
+           self.assertEquals(response.status_code, 200)
+           self.assertEquals(response, 'index.html')
+
+      # Test case to test whether the correct template 'index.html' has been fetched.
