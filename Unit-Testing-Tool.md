@@ -39,3 +39,15 @@ class ViewPageTests(SimpleTestCase):
            self.assertEquals(response, 'index.html')
 
       # Test case to test whether the correct template 'index.html' has been fetched.
+
+#Unit testing for order(checkout)
+    def test_read_order(self):
+        self.assertEqual(self.order.order_id, self.order_id)
+        self.assertEqual(self.order.items_jason, self.items_jason)
+        self.assertEqual(self.order.amount, self.amount)
+        self.assertEqual(self.order.email, self.email)
+        self.assertEqual(self.order.address, self.address)
+        self.assertEqual(self.order.city, self.city)
+        self.assertEqual(self.order.state, self.state)
+        self.assertEqual(self.order.zip_code, self.zip_code)
+        self.assertEqual(self.order.phone, self.phone)
